@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Sunday Tokyo · May 24</name>
+  <description><![CDATA[3 locked: Pillow 13:00 · Moffu 15:30 · Goku 19:00]]></description>
+
+  <Style id="locked"><IconStyle><scale>1.3</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/ylw-stars.png</href></Icon></IconStyle></Style>
+  <Style id="major"><IconStyle><scale>1.1</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon></IconStyle></Style>
+  <Style id="bonus"><IconStyle><scale>0.9</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/blu-blank.png</href></Icon></IconStyle></Style>
+  <Style id="station"><IconStyle><scale>0.9</scale><Icon><href>https://maps.google.com/mapfiles/kml/shapes/rail.png</href></Icon></IconStyle></Style>
+
+  <Folder>
+    <name>LOCKED — confirmed bookings / hard anchors</name>
+    <Placemark>
+      <name>Pillow Stand Aoyama (companion)</name>
+      <description><![CDATA[<b>13:00 · ~2 hrs</b><br><br><b>WHAT IT IS:</b> Custom pillow fitting on Aoyama-dōri. A small atelier where they measure neck curvature and sleep posture, then build a pillow to spec from natural fills (buckwheat hull, kapok, latex variants) over a fitted cover.<br><br><b>WHY FOR YOU:</b> Sleep quality is one of the few things you can carry home from Tokyo permanently. Custom-fit pillows are a Japanese sleep specialty going back decades.<br><br><b>KNOWN FOR:</b> Built-on-the-spot construction, conservative aesthetic, repeat clientele who come back for adjustments.<br><br><b>↪ 5 min from Omotesandō station · reading hour OR peel off to Koffee Mameya</b>]]></description>
+      <styleUrl>#locked</styleUrl>
+      <Point><coordinates>139.7174,35.6644,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Capybara Cafe Moffu ✅</name>
+      <description><![CDATA[<b>15:30 sharp · 30 min slot · 2 people</b><br><br><b>BOOKING:</b> ✅ CONFIRMED · ¥8,000 PREPAID (2 × ¥4,000 ticket + all-you-can-drink) · NO REFUNDS · Capybara Cafe is 1F only — cannot use Samoyed Cafe (2F) after<br><br><b>WHAT IT IS:</b> A capybara petting and feeding cafe on Takeshita Street, ground floor of the Om169 Building. You sit at low cushions in a glass-walled room with capybaras lounging in a heated water area, feed them branches and treats, and stroke them while they soak.<br><br><b>WHY FOR YOU:</b> Capybaras are the world's largest rodent and famously placid — they tolerate handling well and lean in. This is the rare Tokyo animal café where the headline animal is the actual attraction.<br><br><b>KNOWN FOR:</b> The largest capybara count in Japan; explicit feeding-and-petting interaction (not just looking); walk-in queue gets long, you have the reserved slot.<br><br>Address: Om169 Bldg 1F, 1-6-9 Jingumae, Shibuya-ku<br><br><b>↪ From Pillow Stand: Chiyoda 1 stop Omotesandō → Meiji-Jingumae + 4 min walk · arrive 15:25</b>]]></description>
+      <styleUrl>#locked</styleUrl>
+      <Point><coordinates>139.7045,35.6712,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Wagyu Sukiyaki Goku Harajuku ✅</name>
+      <description><![CDATA[<b>19:00 sharp · 6-seat counter · 2 adults</b><br><br><b>BOOKING:</b> ✅ CONCIERGE CONFIRMED · 2 adults · cashless (credit card only) · cancel: notify concierge early<br><br><b>WHAT IT IS:</b> A tiny 6-seat counter where one chef cooks A5 wagyu sukiyaki in front of you — slicing, searing in tare-glazed iron pot, lifting through whisked raw egg one piece at a time, then transitioning to rice in the second half.<br><br><b>WHY FOR YOU:</b> Counter intimacy with a single chef, pure single-tradition cuisine (no fusion), and one of the cleanest ways to eat top-grade wagyu. Matches your "counter intimacy + pure cuisine" pattern.<br><br><b>KNOWN FOR:</b> A5 grade Japanese black wagyu, multi-stage sukiyaki where the pot evolves, and the rice closer that locals consider the actual point of the meal.<br><br>Address: 3-23-2 1F, Jingumae, Shibuya-ku · 渋⾕区神宮前3-23-2 1F<br><br><b>↪ Yamanote 1 stop Omotesandō → Harajuku + 5 min walk · or 15 min walk via Cat Street · BE ON TIME</b>]]></description>
+      <styleUrl>#locked</styleUrl>
+      <Point><coordinates>139.7081,35.6709,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+
+  <Folder>
+    <name>MAJOR — the planned spine</name>
+    <Placemark>
+      <name>Hanazono Antique Market</name>
+      <description><![CDATA[<b>~08:30 · Sunday-only · cash · ~45 min</b><br><br><b>WHAT IT IS:</b> An open-air flea market held every Sunday in the gravel forecourt of Hanazono Shrine, a 17th-century Shinto shrine in Shinjuku's backstreets. ~30 vendors, mostly older men who have worked the market for decades.<br><br><b>WHY FOR YOU:</b> Real merchants selling real things at real prices — 1920s silk kimono fragments, Imari and Kutani porcelain, Meiji lacquer, tetsubin teapots. The opposite of a curated tourist market. the companion's market thread + your craft thread, with a real shot at one beautiful old thing.<br><br><b>KNOWN FOR:</b> Vintage Japanese textiles especially kimono and obi; Edo and Meiji-era ceramics; absent of tourist tat. Bargaining respected but mild — 10-15% off list is the norm.<br><br><b>↪ Hotel → Hamamatsuchō walk 8 min → Yamanote to Shinjuku 12 min → walk east 5 min · ~30 min total</b>]]></description>
+      <styleUrl>#major</styleUrl>
+      <Point><coordinates>139.7038,35.6927,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Meiji Jingū</name>
+      <description><![CDATA[<b>~09:45 · ~45 min through grounds</b><br><br><b>WHAT IT IS:</b> Tokyo's defining Shinto shrine, built 1920 for Emperor Meiji and Empress Shōken. The buildings are quiet but the experience is the approach — a 1km gravel path through a planted forest of 100,000 trees donated from every prefecture in Japan in 1912.<br><br><b>WHY FOR YOU:</b> The forest is what people remember, not the shrine. You walk under cedars and the city's sound stops within 30 seconds. The largest torii in Japan stands at the entrance. May catch a Sunday wedding procession.<br><br><b>KNOWN FOR:</b> The forest (a successful century-long urban afforestation); the cypress torii; Shinto weddings on weekends; the wine and sake barrel offerings displayed along the path.<br><br><b>↪ From Hanazono: Yamanote 1 stop south to Harajuku + 3 min walk · ~15 min total</b>]]></description>
+      <styleUrl>#major</styleUrl>
+      <Point><coordinates>139.6993,35.6764,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Streamer Coffee Harajuku</name>
+      <description><![CDATA[<b>~11:00 · Sun 9-18 · seats</b><br><br><b>WHAT IT IS:</b> Third-wave coffee shop launched by Hiroshi Sawada (former World Latte Art Champion), with a small Harajuku sit-down room. Espresso-focused, house-roasted beans.<br><br><b>WHY FOR YOU:</b> One of the few corridor coffee shops with actual seats. Natural sit-down stop after Meiji Jingū before lunch. Latte art is genuinely excellent.<br><br><b>KNOWN FOR:</b> The Military Latte (matcha + espresso layered) — Sawada's signature, copied citywide; consistent espresso; small footprint that fills fast at peak.<br><br><b>↪ 7 min walk from Meiji Jingū entrance toward Omotesandō</b>]]></description>
+      <styleUrl>#major</styleUrl>
+      <Point><coordinates>139.705,35.669,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Harajuku Gyoza Lou</name>
+      <description><![CDATA[<b>11:30 SHARP opening · cash · ~30 min</b><br><br><b>WHAT IT IS:</b> A 30-year-old single-counter gyoza shop tucked off the Harajuku side streets. Two-line menu: fried or steamed, with nira (chive) or without. That's it.<br><br><b>WHY FOR YOU:</b> Genuinely cheap-perfect Tokyo lunch — six gyoza for ¥290 ($2), better than most ¥1500 gyoza in this city. Quick turn at the counter; you eat, pay, leave in 30 min. Hit at 11:30 sharp; by 12:15 the line is 30 deep but moves fast.<br><br><b>KNOWN FOR:</b> Garlic-and-pork filling, hand-pleated wrappers cooked to a crisp lace bottom. Cash only. Counter only.<br><br>Address: 6-2-4 Jingumae, 3 min from Meiji-Jingumae exit 4<br><br><b>↪ 5 min walk from Streamer Coffee</b>]]></description>
+      <styleUrl>#major</styleUrl>
+      <Point><coordinates>139.7059,35.668,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Omotesandō Architecture Walk</name>
+      <description><![CDATA[<b>~12:00-13:00 · ~60 min on foot · no tickets</b><br><br><b>WHAT IT IS:</b> Omotesandō is Tokyo's zelkova-lined "Champs-Élysées." Over twenty years it became the city's open-air gallery of contemporary luxury architecture — each luxury house hiring the best architect they could afford.<br><br><b>WHY FOR YOU:</b> No tickets, no queues, no museum — just a walk where you look up. Four world-class buildings within 800m.<br><br><b>KNOWN FOR:</b> Four to hit: Tod's (Toyo Itō, crosshatched concrete) · Dior (SANAA, translucent veil) · Prada Aoyama (Herzog &amp; de Meuron, diamond glass lattice) · Omotesandō Hills (Tadao Ando, walk the spiral interior).<br><br><b>↪ Start Harajuku end, walk SE 15 min · lands you at Pillow Stand at 12:55</b>]]></description>
+      <styleUrl>#major</styleUrl>
+      <Point><coordinates>139.711,35.6678,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Koffee Mameya</name>
+      <description><![CDATA[<b>Sun 10-18 · stand only · 5-10 min</b><br><br><b>WHAT IT IS:</b> Jewel-box coffee counter in a converted machiya tucked in a back lane off Omotesandō. Six standing positions, no seats. Owner Eiichi Kunitomo greets you, asks how you like your coffee, and chooses a roast from his cellar.<br><br><b>WHY FOR YOU:</b> Bean-as-omakase, the coffee equivalent of a sushi counter where the chef picks. Performance, education, and a single great cup. Worth a 10-min detour from Pillow Stand.<br><br><b>KNOWN FOR:</b> Single-origin curation rotating 15+ roasters globally; unmarked machiya you must really want to find; deliberately slow ritual, no laptops.<br><br>Address: 4-15-3 Jingumae<br><br><b>↪ Set back from Omotesandō main avenue — easy to miss. Slot during the companion's pillow appt OR between afternoon and dinner.</b>]]></description>
+      <styleUrl>#major</styleUrl>
+      <Point><coordinates>139.7117,35.6678,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>HIGASHIYA man (wagashi)</name>
+      <description><![CDATA[<b>Sun 11-19 · take-away or matcha counter</b><br><br><b>WHAT IT IS:</b> Flagship retail of HIGASHIYA, Tokyo's most considered modern wagashi maker. Daily-steamed manju, seasonal nerikiri (sculpted bean-paste sweets), tiny matcha counter at back.<br><br><b>WHY FOR YOU:</b> Wagashi is the underrated half of Japanese craft food — flavour-restrained, season-driven, visually exact. Made every morning so peak texture. Matcha counter is a 15-min informal alternative to a tea ceremony.<br><br><b>KNOWN FOR:</b> Hitokuchi-gashi single-bite wagashi in beautiful boxes; daily-steamed brown sugar manju that sells out by mid-afternoon; seasonal nerikiri by in-house artisan.<br><br>Address: 3-17-14 Minami-Aoyama (1 min from Omotesandō A4 exit)<br><br><b>↪ Slot between Spiral Market and Pillow Stand, or after Moffu before Goku</b>]]></description>
+      <styleUrl>#major</styleUrl>
+      <Point><coordinates>139.7128,35.666,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Japan Traditional Crafts Aoyama Square</name>
+      <description><![CDATA[<b>Sun 11-19 · free entry</b><br><br><b>WHAT IT IS:</b> Non-profit gallery-shop operated by the Association for the Promotion of Traditional Craft Industries — Japan's government-designated trade body. Permanent rotating display + retail of crafts from every prefecture, all "dentōteki kōgeihin" certified.<br><br><b>WHY FOR YOU:</b> The Breitling-moment applied to craft. Knives from Sakai, lacquer from Wajima, washi from Echizen, indigo from Tokushima, kumiko woodwork — all by certified master makers, all priced at what the maker actually charges, no markup.<br><br><b>KNOWN FOR:</b> Authoritative provenance (officially certified); serious price discipline (cheapest place to buy a Sakai knife outside Sakai); quietest serious-shopping room in Tokyo.<br><br>Address: Akasaka 8-1-22<br><br><b>↪ 5 min from Aoyama-Itchome station · slot before pillow OR end of afternoon</b>]]></description>
+      <styleUrl>#major</styleUrl>
+      <Point><coordinates>139.7237,35.6724,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Spiral Market</name>
+      <description><![CDATA[<b>Sun 11-20 · Spiral Bldg 2F</b><br><br><b>WHAT IT IS:</b> Retail floor of Spiral, Fumihiko Maki's iconic 1985 multi-purpose arts building. Focuses on small-batch Japanese design — kitchenware, textiles, stationery, glassware, ceramics from independent makers across Japan.<br><br><b>WHY FOR YOU:</b> Tightly curated, not a department store dump. You'll see things designed and made by one person or one studio. Gift opportunities + things-for-the-house.<br><br><b>KNOWN FOR:</b> Long-running buyer relationships with independent Japanese designers; Maki's spiral interior is worth a look; proximity to HIGASHIYA man (3 min walk).<br><br>Address: Minami-Aoyama 5-6-23, Omotesandō B1 exit]]></description>
+      <styleUrl>#major</styleUrl>
+      <Point><coordinates>139.7184,35.6638,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Found MUJI Aoyama</name>
+      <description><![CDATA[<b>Sun 11-20</b><br><br><b>WHAT IT IS:</b> MUJI's "Found" sub-brand — a curatorial program where buyers travel to remote regions, find anonymous craftspeople making excellent everyday objects, and bring them back as a rotating retail collection. Sold only at this flagship.<br><br><b>WHY FOR YOU:</b> The opposite of designer-brand shopping — baskets, ceramic bowls, hand-tools, textiles surfaced by MUJI's eye for quiet excellence. The discovery layer of Japanese craft, distilled.<br><br><b>KNOWN FOR:</b> Annual themed collections (e.g. "Found in Korea," "Found in Aomori"); rotating stock so a given object may not return; prices reflect maker, not brand premium.<br><br><b>↪ 3 min walk from Spiral Market</b>]]></description>
+      <styleUrl>#major</styleUrl>
+      <Point><coordinates>139.7141,35.6655,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>InterContinental Tokyo Bay (HOTEL)</name>
+      <description><![CDATA[<b>home base</b><br><br><b>WHAT IT IS:</b> Your home base on Tokyo Bay. Yurikamome station directly off the 3rd-floor deck; JR Hamamatsuchō 8-min walk for Yamanote loop access.<br><br><b>↪ End of night from Goku or Shibuya: JR Yamanote to Hamamatsuchō ~15 min + 8 min walk · last train ~midnight</b>]]></description>
+      <styleUrl>#major</styleUrl>
+      <Point><coordinates>139.7591,35.6549,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+
+  <Folder>
+    <name>BONUS — discovery zone</name>
+    <Placemark>
+      <name>Komehyo Shibuya (pre-owned luxury)</name>
+      <description><![CDATA[<b>Sun 10:30-20:00 · 4 floors</b><br><br><b>WHAT IT IS:</b> Shibuya flagship of Komehyo — Japan's largest pre-owned luxury chain, founded 1947, publicly traded. 4 floors: handbags, watches, jewelry, accessories. Every item authenticated in-house with provenance card.<br><br><b>WHY FOR YOU:</b> The Breitling-moment with authentication guarantee. Walk in not looking for anything and leave with a Chanel flap, Hermès Kelly, Cartier Tank — all real, fraction of new, no fakes anywhere in the building. companion-friendly sequel to yesterday.<br><br><b>KNOWN FOR:</b> Most rigorous in-house authentication of any Japanese pre-owned chain; deep stock of Chanel/Hermès/LV/Cartier/Rolex; English-capable staff at Shibuya flagship; tax-free with passport.<br><br>Address: 23-3 Udagawa-cho, Shibuya-ku (near Don Quijote, Center Gai)<br><br><b>↪ Shibuya station Hachiko exit · 5 min walk</b>]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.6986,35.6614,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Nonbei Yokocho (Drunkard's Alley)</name>
+      <description><![CDATA[<b>Evenings only · cash typical</b><br><br><b>WHAT IT IS:</b> Two narrow alleys of postwar shotengai-style bars built into the gap beside Shibuya station, directly under the JR Yamanote tracks. Most bars 2-6 seats, often a single proprietor pouring for regulars. ~30 bars in total.<br><br><b>WHY FOR YOU:</b> Counter intimacy at its purest — you pick a bar by what catches your eye through the noren and you're sitting elbow-to-elbow with the owner in under a minute. The Shibuya answer to Golden Gai but tighter, less tourist-saturated. Perfect pre- or post-Goku detour.<br><br><b>KNOWN FOR:</b> Wooden Showa-era atmosphere preserved despite Shibuya's relentless redevelopment; the friendliness once you sit down (don't loiter outside — just go in); train rumble overhead you forget after the first drink.<br><br><b>↪ 2 min from Shibuya Hachiko exit, under JR tracks toward Miyashita Park</b>]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.7026,35.6597,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Shibuya Sky observation deck</name>
+      <description><![CDATA[<b>Best ~17:30-18:30 sunset · BOOK ONLINE</b><br><br><b>WHAT IT IS:</b> 230-metre open-air rooftop deck at the top of Shibuya Scramble Square (Nikken Sekkei, 2019). 360° unobstructed views — Tokyo Tower, Skytree, Mt. Fuji on a clear day. Glass-walled corner perches let you stand at the edge.<br><br><b>WHY FOR YOU:</b> Best new viewing experience in Tokyo since Skytree opened. Open-air (not behind glass) means real wind, real light, real photographs. Sunset slot is THE moment but conflicts with Goku 19:00 — better banked for a separate evening earlier in the trip OR squeeze 17:00-17:45.<br><br><b>KNOWN FOR:</b> Corner glass perch ("Edge"); sky pool reflection at sunset; timed-entry booking is essential — walk-up usually sold out.<br><br><b>↪ Direct from Shibuya station Scramble Square exit (B6)</b>]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.7029,35.6586,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>% Arabica Shibuya</name>
+      <description><![CDATA[<b>Sun 10-21</b><br><br><b>WHAT IT IS:</b> Shibuya outpost of % Arabica, the Kyoto-rooted specialty roaster that exports its minimalist storefronts globally. House-roasted beans, espresso-led menu.<br><br><b>WHY FOR YOU:</b> Fast, excellent, recognizable. Drop in between Komehyo and Nonbei Yokocho. Fast-throughput (less ceremonial than Koffee Mameya, consistently good cup).<br><br><b>KNOWN FOR:</b> "Kyoto blend" house espresso; the often-photographed latte leaf art; the brand's global aesthetic standardization.<br><br><b>↪ 5 min from Shibuya station, near Scramble Square</b>]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.7016,35.6603,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Tower Knives Shibuya</name>
+      <description><![CDATA[<b>Sun 12-19</b><br><br><b>WHAT IT IS:</b> Specialist Japanese-knife retailer in Shibuya, run by knife-trade veterans who speak fluent English. Stocks Sakai, Echizen, Tosa-forged kitchen knives — gyuto, santoku, deba, yanagiba — ¥10k entry to ¥80k+ master-smith. Free engraving.<br><br><b>WHY FOR YOU:</b> Cooking thread + craft thread, with someone who can explain the steel (white #2 vs blue #2 vs VG-10), the grind (single-bevel vs double), and what you'd actually use it for. Opposite of a Tokyu Hands knife shelf.<br><br><b>KNOWN FOR:</b> English-fluent staff who'll demo on radish; honyaki (water-quenched) high-end stock; free same-day engraving in Japanese script.<br><br>Address: 1-18-2 Higashi, Shibuya-ku<br><br><b>↪ 8 min from Shibuya east exit</b>]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.7077,35.6562,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>MIYASHITA PARK + Shibuya Yokocho</name>
+      <description><![CDATA[<b>Daytime · park always open · shops Sun 11-21</b><br><br><b>WHAT IT IS:</b> 2020 Nikken Sekkei redevelopment — four-block elevated rooftop park (sand court, bouldering wall, skate area, café) over three floors of retail (LV through Japanese streetwear), plus Shibuya Yokocho food alley along the ground perimeter with regional Japanese cuisine vendors.<br><br><b>WHY FOR YOU:</b> Architecturally interesting, daytime-friendly walk-through; lets you sample a couple of regional bites without committing to a meal. Rooftop is genuinely pleasant.<br><br><b>KNOWN FOR:</b> The bouldering wall on the roof (you can watch climbs); Bonjour Records flagship inside; the curated yokocho vs the chaos of older Shibuya alleys.<br><br><b>↪ 5 min from Shibuya station</b>]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.7037,35.6608,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Design Festa Gallery (Harajuku)</name>
+      <description><![CDATA[<b>Sun 11-20 · free entry</b><br><br><b>WHAT IT IS:</b> Independent two-building art gallery in a Harajuku backstreet, founded 1998 as year-round home for the Design Festa event. ~70 small rooms (some closet-sized), each rented week-to-week by individual artists for solo shows.<br><br><b>WHY FOR YOU:</b> Pure discovery zone. Rotating every few days, no curator, no theme — you walk through and let things catch your eye.<br><br><b>KNOWN FOR:</b> Launching careers of young Japanese contemporary artists; the painted wrought-iron exterior (Instagram landmark); cafe-bar on ground floor for a beer between rooms.<br><br>Address: 3-20-18 Jingumae<br><br><b>↪ 8 min from Harajuku / Meiji-Jingumae, behind Cat Street</b>]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.708,35.6692,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Yoyogi Park Sunday gate</name>
+      <description><![CDATA[<b>Sun afternoons · weather permitting · ~15 min</b><br><br><b>WHAT IT IS:</b> Harajuku-side entrance of Yoyogi Park — broad open plaza just inside the gate. Sunday afternoons host the famous Tokyo Rockabilly Club, a crew of 60s-rockabilly dancers in slicked-back hair and leather jackets dancing to a portable boom box, alongside drum circles and other micro-scenes.<br><br><b>WHY FOR YOU:</b> Genuine street-level Tokyo subculture, not a tourist trap. Same crews have been dancing here for ~40 years. Free 15-min walkthrough between Meiji Jingū and lunch.<br><br><b>KNOWN FOR:</b> Tokyo Rockabilly Club (active since 1980s); the park's vast lawn area; cherry blossoms in season (May is leafy and calm).<br><br><b>↪ Across the bridge from Harajuku station, opposite Meiji Jingū</b>]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.6953,35.6712,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Togo Shrine antique market (today, 4th Sun)</name>
+      <description><![CDATA[<b>1st &amp; 4th Sundays · TODAY · verify on day</b><br><br><b>WHAT IT IS:</b> Smaller-scale antique flea market in the grounds of Togo Shrine, the 1940 Shinto shrine in Harajuku for Admiral Tōgō Heihachirō. ~30-50 vendors selling vintage Japanese ceramics, kimono, art books, militaria, lacquer, kitchen tools.<br><br><b>WHY FOR YOU:</b> Second antique market option, much closer than Hanazono — walkable from Meiji-Jingumae. If Hanazono didn't grab you, Togo is the same merchant world without the train ride. Smaller stock but better neighborhood.<br><br><b>KNOWN FOR:</b> Wooded shrine grounds (pocket of calm inside Harajuku); 1st-and-4th-Sunday cadence; occasional weather cancellations — verify same day.<br><br>Address: 1-5-3 Jingumae<br><br><b>↪ 5 min from Meiji-Jingumae · 8 min from Harajuku station</b>]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.7064,35.6717,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Tokyu Plaza Omotesandō rooftop</name>
+      <description><![CDATA[<b>Daytime · 6F · free</b><br><br><b>WHAT IT IS:</b> 2012 Hiroshi Nakamura-designed retail building at the Harajuku-Omotesandō crossing. Entrance is a tunnel of mirrored escalators (famous photo); 6F has a free open-air rooftop garden with seating.<br><br><b>WHY FOR YOU:</b> 15-min stop with a coffee. Quieter than you'd guess from the chaos at street level. Best mid-altitude view of the Harajuku-Omotesandō intersection.<br><br><b>KNOWN FOR:</b> The mirrored escalator entrance; the often-overlooked rooftop; the Nakamura design language.<br><br><b>↪ At Harajuku-Omotesandō crossing</b>]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.7066,35.6685,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Capyneko Harajuku (backup capybara — not needed)</name>
+      <description><![CDATA[<b>Sun 10-20 · BACKUP only</b><br><br><b>WHAT IT IS:</b> Capybara-and-cat cafe directly next door to Moffu on Takeshita Street. 50 min slot vs Moffu's 30 min.<br><br><b>WHY FOR YOU:</b> Pinned only as backup-if-Moffu-cancelled. With Moffu CONFIRMED, you don't need this.<br><br><b>↪ Adjacent to Moffu · phone 03-6271-5127</b>]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.7044,35.6713,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Utsuwa Omusubi (Hanare) — ceramics</name>
+      <description><![CDATA[<b>Sun afternoons typically 13-19</b><br><br><b>WHAT IT IS:</b> Small contemporary-ceramics shop in Minami-Aoyama, pairing functional tableware (cups, bowls, plates) with rotating seasonal exhibitions of single makers. Owner-curated, low-traffic.<br><br><b>WHY FOR YOU:</b> Opposite of Aoyama-flagship-luxury vibe. Likely the only customer for stretches; staff patient, explains the maker behind each piece. Discovery zone for one beautiful bowl to take home.<br><br><b>KNOWN FOR:</b> Working with young Japanese ceramic artists; rotating exhibitions every 2-3 weeks; considered backstreet location.<br><br><b>↪ Walk through Aoyama backstreets en route to/from Pillow Stand</b>]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.716,35.6647,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Cat Street (Harajuku → Shibuya)</name>
+      <description><![CDATA[<b>Daytime · 15-min stroll</b><br><br><b>WHAT IT IS:</b> 800m back street paralleling Omotesandō between Harajuku and Shibuya, locally called "Cat Street" (Kyatto Sutorito). Lined with vintage clothing, indie sneakers, small Japanese labels, secondhand designer, cafés.<br><br><b>WHY FOR YOU:</b> Most efficient walk between Harajuku and Shibuya AND browse along the way. Stumble-find zone. Anchored by Ragtag (designer secondhand), Kinji and Flamingo (vintage), and a rotating cast of pop-ups.<br><br><b>KNOWN FOR:</b> One of the few Tokyo retail streets not homogenized by chains; small label / vintage density; cafés tucked in alleys off the main lane.<br><br><b>↪ 15 min end-to-end without stopping</b>]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.706,35.6675,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Ragtag Omotesandō</name>
+      <description><![CDATA[<b>Sun 11-20</b><br><br><b>WHAT IT IS:</b> Omotesandō branch of Ragtag, Japan's most respected pre-owned designer chain. Two floors of curated secondhand — Japanese designers (Comme des Garçons, Yohji Yamamoto, Issey Miyake) and European houses (Margiela, Prada, Saint Laurent).<br><br><b>WHY FOR YOU:</b> Real finds at 30-50% off retail, all authenticated. Different inventory from Komehyo (less leather-goods, more ready-to-wear and avant-garde Japanese). Quieter shopping environment.<br><br><b>KNOWN FOR:</b> Deepest Comme des Garçons secondhand stock in Tokyo; careful condition grading; Omotesandō location vs busier Shibuya branch.<br><br>Address: 6-14-2 Jingumae · on Cat Street]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.7048,35.665,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Sou Sou Aoyama</name>
+      <description><![CDATA[<b>Sun 11-20</b><br><br><b>WHAT IT IS:</b> Aoyama flagship of Sou Sou, Kyoto label using traditional Japanese fabrics for modern silhouettes — split-toe tabi shoes, modern hanten jackets, geometric tenugui cotton textiles, samue work-clothes.<br><br><b>WHY FOR YOU:</b> Looks like nowhere else. Aesthetic is recognizably Japanese without being costume — wearable in real life. The tabi-style shoes alone are a memorable Japan-only purchase.<br><br><b>KNOWN FOR:</b> Original tabi sneakers (split-toe canvas shoes); collaborations with traditional Kyoto textile mills; geometric tenugui patterns that spread across Japanese design.<br><br><b>↪ Aoyama side of Omotesandō</b>]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.7138,35.6657,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Postalco (Tomigaya)</name>
+      <description><![CDATA[<b>Sun 12-19</b><br><br><b>WHAT IT IS:</b> Small Tokyo studio-shop by American designer Mike Abelson (relocated to Tokyo early 2000s). Notebooks, wallets, snap rings, pressing boards, leather goods — every product designed in-house and made in Japan.<br><br><b>WHY FOR YOU:</b> Working-engineer's aesthetic — every object has a clear function and the design exists to serve it. Beautiful, slow, considered. The notebook-and-leather corner you can lose 20 minutes in.<br><br><b>KNOWN FOR:</b> The pressing board (beloved cut-and-paste workspace); snap-pad ring binder; linen-covered notebooks; Abelson's slow-design philosophy.<br><br>Address: 2-10-3 Tomigaya<br><br><b>↪ 10 min west of Yoyogi-koen — slight detour, worth it if already west</b>]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.6883,35.666,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>AKOMEYA TOKYO (NEWoMan Shinjuku)</name>
+      <description><![CDATA[<b>Sun 10-22 · en route from Hanazono</b><br><br><b>WHAT IT IS:</b> Lifestyle shop organized entirely around Japanese rice culture — heritage rice varieties by named farmer, rice-cooking kitchenware (donabe, copper, kamado-style), knives, ceramics, pickles, sake, condiments.<br><br><b>WHY FOR YOU:</b> "Ordinary done beautifully" — everyday Japanese kitchen curated to a fault. Compact, focused, easy to find a great gift OR something for your own kitchen.<br><br><b>KNOWN FOR:</b> Named-farmer rice display (buy a kilo of one specific farm); donabe collection; in-store café for onigiri lunch.<br><br>Address: NEWoMan Shinjuku, south exit of Shinjuku station<br><br><b>↪ Slot on walk between Hanazono and Yamanote southbound</b>]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.7006,35.6896,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Beams Japan Shinjuku</name>
+      <description><![CDATA[<b>Sun 11-20 · 6 floors</b><br><br><b>WHAT IT IS:</b> Flagship of Beams' "Japan" sub-brand — six-floor concept store dedicated entirely to Japan-made products. Floors: contemporary craft, food and sake, sneakers, ceramics, traditional crafts, gifts.<br><br><b>WHY FOR YOU:</b> One stop, six categories of excellent Japanese making, every item buyable. Stops you in your tracks. On the walk from Hanazono back to Shinjuku station.<br><br><b>KNOWN FOR:</b> Food floor (regional Japanese snacks, small-brewery sake); sneaker floor (Japan-only Nike, limited drops); craft floor working with regional kogei makers.<br><br>Address: 3-32-6 Shinjuku<br><br><b>↪ 5 min from Shinjuku east exit, on the way from Hanazono to Yamanote</b>]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.7022,35.6906,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>D&amp;Department Shibuya (Hikarie 8F)</name>
+      <description><![CDATA[<b>Sun 11-20</b><br><br><b>WHAT IT IS:</b> Shibuya outlet of D&amp;Department, the influential design-as-philosophy retail concept founded by Kenmei Nagaoka. Thesis: products that last decades — durable Japanese ceramics, classic stationery, regional crafts, secondhand classic furniture.<br><br><b>WHY FOR YOU:</b> An argument made tangible. Every object is there because Nagaoka's team believes it will still be relevant in 30 years. A gentle counter-cultural shop in the middle of Shibuya.<br><br><b>KNOWN FOR:</b> The d Mark certification for "long-life design"; "d travel" prefecture-by-prefecture craft guides; bilingual signage explaining the philosophy.<br><br>Address: Hikarie 8F, direct from Shibuya station]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.7035,35.6592,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>La Vinería Aoyama (wine bar)</name>
+      <description><![CDATA[<b>Sun 17-23 · pre-dinner</b><br><br><b>WHAT IT IS:</b> Small Italian-leaning wine bar in a quieter Aoyama backstreet — comfortable counter and a few tables. Deep list including natural wines and Etna producers, plus short menu of small plates (charcuterie, marinated vegetables, cheese).<br><br><b>WHY FOR YOU:</b> the companion's wine thread. One glass each before Goku if appetite holds. Counter intimacy with the owner pouring.<br><br><b>KNOWN FOR:</b> Etna reds (Nerello Mascalese and Cappuccio) and natural Italian wines hard to find elsewhere in Tokyo; small-plate program that pairs with the list.<br><br><b>↪ 10 min stroll from Spiral through quiet Aoyama blocks</b>]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.7252,35.6647,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Daikanyama T-Site (Tsutaya)</name>
+      <description><![CDATA[<b>Sun 7-23</b><br><br><b>WHAT IT IS:</b> Klein Dytham Architecture's 2011 redevelopment — Tsutaya bookstore split across three pavilions with magazine-archive wall on 2F, deep design/travel/art sections, Anjin wine bar inside (vintage magazines as decor). Log Road behind: indie shops along an old freight rail.<br><br><b>WHY FOR YOU:</b> The destination bookstore. You can sink into it for hours. Plus Anjin wine bar inside if you want a glass while you read.<br><br><b>KNOWN FOR:</b> Architecture (white "T" facade is iconic); magazine wall; in-store Anjin wine bar; broader Daikanyama neighborhood.<br><br><b>↪ From Shibuya: 1 stop Tōyoko line to Daikanyama · DON'T LOSE TRACK — Goku 19:00</b>]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.7022,35.6492,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>SG Club Shibuya</name>
+      <description><![CDATA[<b>~22:00 · WALK-IN ONLY post-19:30</b><br><br><b>BOOKING:</b> Concierge confirmed — online booking only at 18:00 or 19:30. After 19:30 = walk-in only.<br><br><b>WHAT IT IS:</b> Shingo Gokan's two-floor cocktail concept in Shibuya. Gokan is a globally top-ranked Japanese bartender (Angel's Share NYC alum); SG Club is his Tokyo flagship. Upstairs "Sip" is refined classics; downstairs "Guzzle" is louder and more playful.<br><br><b>WHY FOR YOU:</b> Cocktail thread. World-class drinks executed by a globally serious team in a setting designed for late-night drink-and-talk.<br><br><b>KNOWN FOR:</b> Top-50-globally on World's 50 Best Bars; "Sip" / "Guzzle" / "Savor" tri-format; Gokan's whisky and pisco programs.<br><br><b>↪ From Goku: Meiji-Jingumae Chiyoda → Omotesandō → Ginza to Shibuya · ~10 min · or 20-min walk</b>]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.6987,35.6587,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Aman Tokyo lobby (Otemachi)</name>
+      <description><![CDATA[<b>Late-night · skip tonight, bank for slower evening</b><br><br><b>WHAT IT IS:</b> 33F lobby of Aman Tokyo, top of Otemachi Tower. By Kerry Hill Architects — 30-metre washi-paper-screen ceiling lit from within, indoor garden, lounge overlooking Imperial Palace and city skyline. Lobby bar drinks from ~¥3,000.<br><br><b>WHY FOR YOU:</b> The most architecturally complete drink in the city. Worth a pilgrimage for the room alone. But SG Club is already tonight's late call — bank Aman for a slower evening earlier or later in the trip.<br><br><b>KNOWN FOR:</b> Kerry Hill design; washi ceiling; the indoor garden; views over Imperial Palace.<br><br><b>↪ 33F Otemachi Tower</b>]]></description>
+      <styleUrl>#bonus</styleUrl>
+      <Point><coordinates>139.7644,35.6843,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+
+  <Folder>
+    <name>STATIONS — transit hubs</name>
+    <Placemark>
+      <name>Hamamatsuchō (JR Yamanote)</name>
+      <description><![CDATA[<b>hotel-side · 8 min walk</b><br><br><b>WHAT IT IS:</b> JR Yamanote loop. To Shinjuku (Hanazono morning) ~12 min northbound; to Harajuku ~10 min northwest.]]></description>
+      <styleUrl>#station</styleUrl>
+      <Point><coordinates>139.7569,35.6553,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Shinjuku (JR + multiple)</name>
+      <description><![CDATA[<b>Hanazono · NEWoMan/AKOMEYA · Beams Japan</b><br><br><b>WHAT IT IS:</b> 1 stop from Harajuku on Yamanote. Hanazono Shrine 5 min east of east exit. NEWoMan (AKOMEYA) south exit; Beams Japan 5 min east.]]></description>
+      <styleUrl>#station</styleUrl>
+      <Point><coordinates>139.7006,35.6896,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Harajuku (JR Yamanote)</name>
+      <description><![CDATA[<b>day entry after Hanazono</b><br><br><b>WHAT IT IS:</b> Meiji Jingū at entrance. Cat Street south to Shibuya. Yoyogi Park gate across the bridge.]]></description>
+      <styleUrl>#station</styleUrl>
+      <Point><coordinates>139.7027,35.6702,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Meiji-Jingumae (Chiyoda)</name>
+      <description><![CDATA[<b>closest to Moffu · Goku · Streamer · Togo</b><br><br><b>WHAT IT IS:</b> Chiyoda line direct to Omotesandō (1 stop) for the afternoon pivot.]]></description>
+      <styleUrl>#station</styleUrl>
+      <Point><coordinates>139.706,35.67,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Omotesandō</name>
+      <description><![CDATA[<b>Pillow 5 min · Spiral 3 min · HIGASHIYA 1 min · Koffee Mameya 4 min</b><br><br><b>WHAT IT IS:</b> Three subway lines (Chiyoda/Ginza/Hanzomon). The afternoon hinge. Chiyoda 1 stop to Meiji-Jingumae for Moffu.]]></description>
+      <styleUrl>#station</styleUrl>
+      <Point><coordinates>139.7124,35.6657,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Aoyama-Itchome</name>
+      <description><![CDATA[<b>closest to Japan Traditional Crafts Aoyama Square</b><br><br><b>WHAT IT IS:</b> East end of the Aoyama corridor.]]></description>
+      <styleUrl>#station</styleUrl>
+      <Point><coordinates>139.7237,35.6724,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Shibuya (JR + multiple)</name>
+      <description><![CDATA[<b>SG Club · Komehyo · Nonbei · MIYASHITA · D&amp;Dept · Tower Knives · Sky · % Arabica</b><br><br><b>WHAT IT IS:</b> Back to hotel: Yamanote to Hamamatsuchō ~15 min · last train ~midnight.]]></description>
+      <styleUrl>#station</styleUrl>
+      <Point><coordinates>139.7016,35.658,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+
+</Document>
+</kml>
